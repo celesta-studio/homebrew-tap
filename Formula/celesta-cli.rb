@@ -27,6 +27,8 @@ class CelestaCli < Formula
     depends_on arch: :x86_64
   end
 
+  conflicts_with "celesta-cli@beta", because: "both install `celesta` and `celesta-exporter`"
+
   # The FFmpeg plugin's libraries have @rpath IDs; without this, Homebrew
   # rewrites them and re-signs them ad hoc, and the plugin program, signed
   # with the Developer ID and the hardened runtime, refuses to load them.

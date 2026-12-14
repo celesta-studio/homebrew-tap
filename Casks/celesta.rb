@@ -7,6 +7,7 @@ cask "celesta" do
   desc "Code-first video creation with React"
   homepage "https://celesta.natsuneko.cat/en/"
 
+  conflicts_with cask: "celesta@beta"
   depends_on arch: :arm64
   depends_on macos: :tahoe
 
