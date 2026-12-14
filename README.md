@@ -28,10 +28,10 @@ The beta channel follows the newest release, pre-releases (such as
 
 ```sh
 brew install --cask celesta-studio/tap/celesta@beta
-brew install celesta-studio/tap/celesta-cli@beta
+brew install celesta-studio/tap/celesta-cli-beta
 ```
 
-`celesta@beta` installs the same app as `celesta`, and `celesta-cli@beta` the
+`celesta@beta` installs the same app as `celesta`, and `celesta-cli-beta` the
 same commands as `celesta-cli`: uninstall one before installing the other.
 
 The release workflow of [Celesta](https://github.com/celesta-studio/Celesta)
