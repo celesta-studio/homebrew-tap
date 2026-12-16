@@ -1,6 +1,6 @@
 cask "celesta" do
-  version "0.11.0"
-  sha256 "81ef16573ba407adb70c5af6b2ce9a0be402747283a77c97d222a8986e1f0cf6"
+  version "0.12.0"
+  sha256 "b7dd8539ae6f6aed569e9d558cb67dddf97e507e20f5629ebb53ef4f8bb40566"
 
   url "https://github.com/celesta-studio/Celesta/releases/download/v#{version}/Celesta-#{version}-macos-arm64.dmg"
   name "Celesta"

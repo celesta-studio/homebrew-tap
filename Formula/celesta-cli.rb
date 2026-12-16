@@ -4,13 +4,13 @@
 class CelestaCli < Formula
   desc "Command-line renderer for Celesta's code-first video compositions"
   homepage "https://celesta.natsuneko.cat/en/"
-  version "0.0.0"
+  version "0.12.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/celesta-studio/Celesta/releases/download/v#{version}/Celesta-#{version}-macos-arm64-cli.tar.gz"
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+      sha256 "c353503a722f203142ed7ead6087d926abe3d5aff7c553a4ded5fe58553af44b"
     end
 
     depends_on arch: :arm64
@@ -21,7 +21,7 @@ class CelestaCli < Formula
   on_linux do
     on_intel do
       url "https://github.com/celesta-studio/Celesta/releases/download/v#{version}/Celesta-#{version}-linux-x64.tar.gz"
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+      sha256 "1e56ae8e670087b450a5d20623c9a18b1aa85424b296f9fd2b8c346f11612fb6"
     end
 
     depends_on arch: :x86_64
