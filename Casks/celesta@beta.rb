@@ -2,8 +2,8 @@
 # celesta-studio/Celesta sets `version` and `sha256`
 # (scripts/update-homebrew-tap.py); edit the rest here.
 cask "celesta@beta" do
-  version "0.12.0"
-  sha256 "b7dd8539ae6f6aed569e9d558cb67dddf97e507e20f5629ebb53ef4f8bb40566"
+  version "0.12.1"
+  sha256 "eb958673a0b4ceb5f64ac9902ef9dec3c65b4bcfef99fdea7fe717bb6f338155"
 
   url "https://github.com/celesta-studio/Celesta/releases/download/v#{version}/Celesta-#{version}-macos-arm64.dmg"
   name "Celesta"
